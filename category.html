@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop all | SHOP.CO</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body id="top" data-page="category">
+    <header class="header">
+        <div class="top" id="offer-bar"><p>Sign up and get 20% off your first order. <a href="category.html?filter=new">Shop now</a></p><button class="close" type="button" aria-label="Close offer">×</button></div>
+        <div class="head wrap">
+            <a class="logo" href="index.html">SHOP.CO</a>
+            <nav class="menu" aria-label="Main navigation"><a href="category.html">Shop <span class="down">⌄</span></a><a href="category.html?filter=sale">On Sale</a><a href="category.html?filter=new">New Arrivals</a><a href="index.html#brands">Brands</a></nav>
+            <form class="search" role="search"><img src="images/search.png" alt=""><input type="search" name="q" placeholder="Search for products..." aria-label="Search for products"></form>
+            <div class="icons"><button class="small-search" type="button" aria-label="Open search"><img src="images/search.png" alt=""></button><a class="cart-link" href="cart.html" aria-label="Shopping cart"><img src="images/cart.png" alt=""><span class="cart-count" id="cart-count">0</span></a><button class="account" type="button" aria-label="Account"><img src="images/user.png" alt=""></button></div>
+        </div>
+    </header>
+    <main class="wrap page">
+        <nav class="path" aria-label="Breadcrumb"><a href="index.html">Home</a><span>›</span><span>Casual</span></nav>
+        <div class="category-layout">
+            <aside class="filters" id="filters">
+                <div class="filter-head"><h2>Filters</h2><button class="filter-close" type="button" aria-label="Close filters">×</button></div>
+                <div class="filter-part"><h3>Categories</h3><label><input type="checkbox" name="type" value="T-shirts"> T-shirts</label><label><input type="checkbox" name="type" value="Shirts"> Shirts</label><label><input type="checkbox" name="type" value="Jeans"> Jeans</label><label><input type="checkbox" name="type" value="Outerwear"> Outerwear</label></div>
+                <div class="filter-part"><h3>Price</h3><div class="price-range"><span>$0</span><input id="price-filter" type="range" min="50" max="300" value="300" aria-label="Maximum price"><span id="price-value">$300</span></div></div>
+                <div class="filter-part"><h3>Colors</h3><div class="colors"><button type="button" class="color green" data-color="Green" aria-label="Green"></button><button type="button" class="color red" data-color="Red" aria-label="Red"></button><button type="button" class="color yellow" data-color="Yellow" aria-label="Yellow"></button><button type="button" class="color blue" data-color="Blue" aria-label="Blue"></button><button type="button" class="color navy" data-color="Navy" aria-label="Navy"></button><button type="button" class="color purple" data-color="Purple" aria-label="Purple"></button><button type="button" class="color pink" data-color="Pink" aria-label="Pink"></button><button type="button" class="color white" data-color="White" aria-label="White"></button><button type="button" class="color black" data-color="Black" aria-label="Black"></button><button type="button" class="color orange" data-color="Orange" aria-label="Orange"></button></div></div>
+                <div class="filter-part"><h3>Size</h3><div class="sizes"><button type="button" data-size="XS">XS</button><button type="button" data-size="S">S</button><button type="button" data-size="M">M</button><button type="button" data-size="L">L</button><button type="button" data-size="XL">XL</button></div></div>
+                <div class="filter-part"><h3>Dress style</h3><label><input type="checkbox" name="style" value="Casual"> Casual</label><label><input type="checkbox" name="style" value="Formal"> Formal</label><label><input type="checkbox" name="style" value="Party"> Party</label><label><input type="checkbox" name="style" value="Gym"> Gym</label></div>
+                <button class="black-button apply-filters" type="button">Apply Filter</button>
+                <button class="clear-filters" type="button">Clear all</button>
+            </aside>
+            <section class="listing">
+                <div class="list-head"><div><h1>Casual</h1><p id="results-text">Showing all products</p></div><div class="list-tools"><button class="mobile-filters" type="button">Filters</button><label>Sort by <select id="sort-products" aria-label="Sort products"><option value="popular">Most popular</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="rating">Top rated</option></select></label></div></div>
+                <div class="product-grid category-grid" id="category-products"></div>
+                <p class="empty-message" id="empty-products" hidden>No products match those filters.</p>
+                <div class="pages"><button type="button" data-page-step="-1">← Previous</button><span>1</span><button type="button" data-page-step="1">Next →</button></div>
+            </section>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="wrap">
+            <section class="news"><h2>Stay up to date about<br>our latest offers</h2><form class="news-form"><label><img src="images/mail.png" alt=""><input type="email" name="email" placeholder="Enter your email address" required></label><button type="submit">Subscribe to Newsletter</button><p class="form-message" aria-live="polite"></p></form></section>
+            <div class="foot"><section class="brand"><a class="logo" href="index.html">SHOP.CO</a><p>We have clothes that suit your style and which you're proud to wear. From women to men.</p><div class="social"><a href="index.html#brands" aria-label="Twitter">𝕏</a><a href="index.html#brands" aria-label="Facebook">f</a><a href="index.html#brands" aria-label="Instagram">◎</a></div></section><section class="column"><h3>Company</h3><a href="index.html#brands">About</a><a href="index.html#brands">Features</a><a href="index.html#brands">Works</a><a href="index.html#brands">Career</a></section><section class="column"><h3>Help</h3><a href="index.html#brands">Customer Support</a><a href="index.html#brands">Delivery Details</a><a href="index.html#brands">Terms &amp; Conditions</a><a href="index.html#brands">Privacy Policy</a></section><section class="column"><h3>FAQ</h3><a href="index.html#brands">Account</a><a href="index.html#brands">Manage Deliveries</a><a href="cart.html">Orders</a><a href="index.html#brands">Payments</a></section><section class="column"><h3>Resources</h3><a href="category.html">Shop</a><a href="index.html#brands">Style guide</a><a href="index.html#brands">How to - Blog</a><a href="index.html#brands">Contact</a></section></div>
+            <div class="bottom"><p>SHOP.CO © 2023, All Rights Reserved</p><div class="payments" aria-label="Accepted payment methods"><span>VISA</span><span>mastercard</span><span>PayPal</span><span>Apple Pay</span></div></div>
+        </div>
+    </footer>
+    <div class="notice" role="status" aria-live="polite"></div><a class="up" href="#top" aria-label="Back to top">↑</a>
+</body>
+</html>
